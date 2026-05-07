@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/src/**)",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\src\\\\nisa_keisan\\\\lib\\\\models\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\src\\\\nisa_keisan\\\\lib\\\\logic\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\src\\\\nisa_keisan\\\\lib\\\\screens\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\src\\\\nisa_keisan\\\\lib\\\\widgets\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\src\\\\nisa_keisan\\\\assets\\\\icon\")",
+      "PowerShell(Get-ChildItem \"c:\\\\src\\\\nisa_keisan\" -Recurse -File | Where-Object { $_.Extension -match \"\\\\.\\(png|jpg|jpeg|webp|svg\\)\" } | Select-Object FullName, Length)",
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\src\\\\nisa_keisan\\\\.github\\\\workflows\")"
+    ]
+  }
+}
