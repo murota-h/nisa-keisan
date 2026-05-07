@@ -1,0 +1,35 @@
+{
+    "name": "新NISAシミュレーター",
+    "short_name": "NISAシミュ",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#04081A",
+    "theme_color": "#04081A",
+    "description": "新NISA積立シミュレーター。S&P500複利計算・税額控除対応。",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
